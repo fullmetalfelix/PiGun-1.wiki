@@ -3,14 +3,25 @@
 
 * overview pic with all 3d printed parts and their names
 
+
+
 ## Boards & Cables
 
-These boards were constructed as indicated [here](asd)
-* overview pic with all 3d printed parts and their names
+
+* overview pic with the boards
+
+These boards were constructed as indicated [here](https://github.com/fullmetalfelix/PiGun-1/wiki/Electronics)
+
+
+* overview pic with the cables
+
+The DC female socket with its wires is a commercial product, 
+the handle button cables were built following [these instructions](https://github.com/fullmetalfelix/PiGun-1/wiki/Cables).
+
 
 ## Extra Components
 
-* picture of solenoid
+* picture of solenoid, PiZero, camera
  
 
 > [!NOTE]  
