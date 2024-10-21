@@ -1,14 +1,8 @@
 
-***
-
 # [Home](https://github.com/fullmetalfelix/PiGun-1/wiki)
 
-***
+# [Hardware Guide](https://github.com/fullmetalfelix/PiGun-1/wiki)
+## [Electronics](https://github.com/fullmetalfelix/PiGun-1/wiki)
+## [Device Assembly](https://github.com/fullmetalfelix/PiGun-1/wiki)
 
-lol
-
-***
-
-trolol
-
-***
+# [Software Guide](https://github.com/fullmetalfelix/PiGun-1/wiki)
