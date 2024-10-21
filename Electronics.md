@@ -1,12 +1,35 @@
 # Overview
 
+Inside a PiGun there are two electronic boards. 
+The first one, located in the handle divides and distributes power to the different components.
+The second one is the main board, located in the underbarrel area, which hosts the Pi Zero and other circuitry needed for PiGun operation.
 
 # Power Supply Board
 
+The power supply board is so simple that we did not find it reasonable to design a dedicated PCB.
 
 
 
 # Main Board
+
+
+## PiGun 1F PCB
+
+The repo includes a PCB design that can be submitted to a manufacturer (like JLPCB or Aisler) and shipped at a moderate cost. 
+This design does not include sockets, connectors or other components: you will have to solder them yourself on the PCB. However, the wiring is printed in the PCB copper layers.
+
+
+
+## Full DIY Solution
+
+Before designing a PCB, early PiGun prototypes featured a home-made main board, soldered on a perforated board.
+
+
+
+Good luck!
+
+
+
 
 
 
