@@ -33,6 +33,7 @@ All cables are secured to the main board with XXX connectors. In practice you ca
 
 ### Reload button (RLD)
 
+The wires should be soldered on the inner side of the tactile switch pins, otherwise it will not fit in the slot located in the right-hand side of the 3D printed PiGun handle.
 
 ### Magazine button (MAG)
 
