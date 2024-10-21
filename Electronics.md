@@ -14,7 +14,8 @@ The power supply board is so simple that we did not find it reasonable to design
 ![parts required for the power supply board](imgurl)
 
 > [!IMPORTANT]  
-> Any voltage regulator could do, as long as it fits in the handle.
+> * Any voltage regulator could do, as long as it fits in the handle.
+> * The M2 mounting holes on the PiGun handle part are positioned to match the holes on this perfboard.
 
 
 1. solder four male headers on the perfboard, to host the LM
@@ -42,6 +43,12 @@ This design does not include sockets, connectors or other components: you will h
 ## Full DIY Solution
 
 Before designing a PCB, early PiGun prototypes featured a home-made main board, soldered on a perforated board.
+
+
+> [!IMPORTANT] 
+> The M2 mounting holes on the PiGun are positioned to match the holes on this perfboard.
+
+The headers must be positioned to fit in the through holes of the LM board.
 
 
 
