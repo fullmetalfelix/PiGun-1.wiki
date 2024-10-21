@@ -71,17 +71,18 @@ The camera holder assembly is now ready.
 
 
 
-. connect HD-L to H-L using two M2 (long) screws and nuts
+. connect HD-L to H-L using two M2 (8mm) screws and nuts
 
 . place the power supply board in the handle and secure it with two M2 nuts
 
+. secure the DPAD panel to H-L using two M2 (8mm) screws (nuts optional if H-L holds the screws in place)
+
 . put the DPAD buttons in the corresponding holes in the DPAD panel
 
-. secure the DPAD panel to H-L using two M2 screws (nuts optional if H-L holds the screws in place)
 
-. place the main PCB in the H-L piece and secure it with M2 screws and nuts
+. place the main PCB in the H-L piece and secure it with M2 (10mm) screws and nuts
 
-. mount the solenoid rod in the slot and secure with an M3 screw
+. mount the solenoid rod in the slot and secure with an M3 (20mm) screw
 > [!NOTE]  
 > Do not run the screw all the way, only until the tip reaches the middle of the rod.
 
@@ -107,8 +108,10 @@ The camera holder assembly is now ready.
 . place the calibration button BT-CAL on its tactile switch on the main board
 
 . secure HD-R to H-R with two M2 screws
+> [!NOTE]  
+> At this point it will be impossible to reach inside and put the nuts. The screw could grab onto the PLA and be fine without nut. Alternatively, this step could be done at the beginning, but it will become much harder to make sure BT-RLD goes into in its slot when closing the left and right part of the handle.
 
-. place H-R above H-L, making sure BT-RLD ends up in its socket
+. place H-R above H-L, making sure BT-RLD ends up in its slot
 
 . drive all screws connecting the left and right side of the device
 . the solenoid screw can now be fully driven in and tightened
