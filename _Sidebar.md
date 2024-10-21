@@ -1,7 +1,7 @@
 
 ***
 
-# [Introduction](https://github.com/fullmetalfelix/PiGun-1/wiki)
+# [Home](https://github.com/fullmetalfelix/PiGun-1/wiki)
 
 ***
 
