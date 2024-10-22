@@ -5,31 +5,38 @@
 
 * overview pic with all 3d printed parts and their names
 
+> [!NOTE]
+> The handle edges that will be in contact with the hand are quite sharp and could use a good sanding.
 
 
-## Boards & Cables
 
 
-* overview pic with the boards
-
-These boards were constructed as indicated [here](https://github.com/fullmetalfelix/PiGun-1/wiki/Electronics)
+## Other Components & Cables
 
 
-* overview pic with the cables
+* power supply board [(instructions here)](https://github.com/fullmetalfelix/PiGun-1/wiki/Electronics#power-supply-board)
+* main board [(instructions here)](https://github.com/fullmetalfelix/PiGun-1/wiki/Electronics#main-board)
+* Pi Zero W (probably works on Pi Zero W 2)
+* PiCamera v2.1 NoIR
+* ArduCam sensor extension cable (200mm)
+* [24V, 25N solenoid](https://www.amazon.de/-/en/Hechen-Electric-Magnet-HS-1039-DC24V/dp/B07MG3VFB9?pd_rd_w=FOZIA&content-id=amzn1.sym.3ca766ce-c047-4185-879c-93939bfa9ae4&pf_rd_p=3ca766ce-c047-4185-879c-93939bfa9ae4&pf_rd_r=0DDGQBBTYHA7QFKTY5PJ&pd_rd_wg=6HM9R&pd_rd_r=7d67977a-c395-4a26-91a8-303b45d609dd&pd_rd_i=B07MG3VFB9&psc=1&ref_=pd_bap_d_grid_rp_0_1_ec_pd_nav_hcs_rp_4_t)
+> [!NOTE]
+> * Connector was attached to its terminals.
+> * First time I ordered the solenoid, its rod had the advertised diameter (8mm) and the PiGun handle was designed to fit it. Ordered again the same item but the rod was slightly larger and the slot had to be filed down.
+* [DC female socket](https://www.amazon.de/dp/B089DXQDS9?ref=ppx_yo2ov_dt_b_fed_asin_title)
+* the three handle button cables [(instructions here)](https://github.com/fullmetalfelix/PiGun-1/wiki/Cables#handle-button-cables).
+* the 24V and 5V power cables [(instructions here)](https://github.com/fullmetalfelix/PiGun-1/wiki/Cables#power-cables).
+* M3 screws and nuts, various length
+* M2 screws and nuts (8mm x6 and 10mm x2)
 
-The DC female socket with its wires is a commercial product, 
-the handle button cables were built following [these instructions](https://github.com/fullmetalfelix/PiGun-1/wiki/Cables).
 
 
-## Extra Components
-
-* picture of solenoid, PiZero, camera
 
 
 # Instructions
 
 > [!IMPORTANT]
-> Before assembling, make sure the Pi Zero can be accessed via SSH on your WiFi network, and the software is installed.
+> Before assembling, make sure the Pi Zero W can be accessed via SSH on your WiFi network, and the software is installed.
 
 
 
@@ -71,15 +78,10 @@ The camera holder assembly is now ready.
 
 
 
-. connect HD-L to H-L using two M2 (8mm) screws and nuts
-
+. connect HD-L to H-L using two M2 (8mm) screws
 . place the power supply board in the handle and secure it with two M2 nuts
-
 . secure the DPAD panel to H-L using two M2 (8mm) screws (nuts optional if H-L holds the screws in place)
-
 . put the DPAD buttons in the corresponding holes in the DPAD panel
-
-
 . place the main PCB in the H-L piece and secure it with M2 (10mm) screws and nuts
 
 . mount the solenoid rod in the slot and secure with an M3 (20mm) screw
