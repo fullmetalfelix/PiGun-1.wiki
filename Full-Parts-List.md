@@ -6,7 +6,11 @@ For the main assembly:
 * [PiCamera V2.1 NoIR](https://www.raspberrypi.com/products/pi-noir-camera-v2/)
 * [ArduCam sensor extension cable 200mm](https://www.arducam.com/product/200mm-sensor-extension-cable-for-raspberry-pi-v2-v3-support-working-on-raspberry-pi-and-jetson-nano/)
 * [PiCamera stub ribbon connector for Pi Zero](https://thepihut.com/products/raspberry-pi-zero-stub-camera-cable-38mm)
+
+
 * [Heschen HS-1039 solenoid (24V, 25N)](https://www.amazon.de/-/en/Hechen-Electric-Magnet-HS-1039-DC24V/dp/B07MG3VFB9?pd_rd_w=FOZIA&content-id=amzn1.sym.3ca766ce-c047-4185-879c-93939bfa9ae4&pf_rd_p=3ca766ce-c047-4185-879c-93939bfa9ae4&pf_rd_r=0DDGQBBTYHA7QFKTY5PJ&pd_rd_wg=6HM9R&pd_rd_r=7d67977a-c395-4a26-91a8-303b45d609dd&pd_rd_i=B07MG3VFB9&psc=1&ref_=pd_bap_d_grid_rp_0_1_ec_pd_nav_hcs_rp_4_t)
+* tactile switches 6x6x5mm x2
+* [springy lever switch button x1](https://www.amazon.de/-/en/InduSKY-Switch-Momentary-Roller-Action/dp/B08734MSDD/ref=pd_sbs_d_sccl_3_2/257-4973534-9248927?pd_rd_w=l51aS&content-id=amzn1.sym.f21ac083-61df-454e-aa6b-f34c98eb37f2&pf_rd_p=f21ac083-61df-454e-aa6b-f34c98eb37f2&pf_rd_r=GPVBKG0ZHNB639B0THPS&pd_rd_wg=GUs3X&pd_rd_r=01df725b-c890-4cef-9a97-e7218c62f271&pd_rd_i=B08734MSDD&psc=1)
 
 For the power supply board:
 
@@ -19,6 +23,7 @@ For the power supply board:
 
 For the main board:
 
+* [Elegoo perfboard 5cm x 7cm](https://www.amazon.de/dp/B0734XYJPM?psc=1&ref=ppx_yo2ov_dt_b_product_details) (if not buying the pre-made PCB)
 * female header for RPi (2x20 2.54mm pitch)
 * n-type MOSFET (high current)
 * diode
@@ -36,8 +41,6 @@ For the main board:
   * 220 ohm x3
   * 75 ohm x1
   * ...
-
-
 
 * bundle wires
 
