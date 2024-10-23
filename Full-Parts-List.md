@@ -27,7 +27,7 @@ Here is a list of all components required to build a PiGun.
 * bundle wires
 
 > [!NOTE]  
-> One could use other connectors instead of the CDH, as long as they fit on the PCB and in the PiGun handle. Dupont should be avoided as they tend to disengage with vibrations.
+> One could use other connectors instead of the CDH, as long as they fit on the PCB and in the PiGun handle. Dupont should be avoided as they tend to disconnect with vibrations.
 
 
 ### Buttons & Switches
