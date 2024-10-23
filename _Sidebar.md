@@ -1,6 +1,7 @@
 
 # [Home](https://github.com/fullmetalfelix/PiGun-1/wiki)
 # Hardware Setup
+* ## [Full Parts List](https://github.com/fullmetalfelix/PiGun-1/wiki/Full-Parts-List)
 * ## [Electronics](https://github.com/fullmetalfelix/PiGun-1/wiki/Electronics)
 * ## [Cables](https://github.com/fullmetalfelix/PiGun-1/wiki/Cables)
 * ## [Device Assembly](https://github.com/fullmetalfelix/PiGun-1/wiki/Device-Assembly)
