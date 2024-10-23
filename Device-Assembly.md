@@ -18,8 +18,9 @@
 * main board [(instructions here)](https://github.com/fullmetalfelix/PiGun-1/wiki/Electronics#main-board)
 * Pi Zero W (probably works on Pi Zero W 2)
 * PiCamera v2.1 NoIR
+* PiCamera stub ribbon connector for Pi Zero
 * ArduCam sensor extension cable (200mm)
-* [24V, 25N solenoid](https://www.amazon.de/-/en/Hechen-Electric-Magnet-HS-1039-DC24V/dp/B07MG3VFB9?pd_rd_w=FOZIA&content-id=amzn1.sym.3ca766ce-c047-4185-879c-93939bfa9ae4&pf_rd_p=3ca766ce-c047-4185-879c-93939bfa9ae4&pf_rd_r=0DDGQBBTYHA7QFKTY5PJ&pd_rd_wg=6HM9R&pd_rd_r=7d67977a-c395-4a26-91a8-303b45d609dd&pd_rd_i=B07MG3VFB9&psc=1&ref_=pd_bap_d_grid_rp_0_1_ec_pd_nav_hcs_rp_4_t)
+* [Heschen HS-1039 solenoid (24V, 25N)](https://www.amazon.de/-/en/Hechen-Electric-Magnet-HS-1039-DC24V/dp/B07MG3VFB9?pd_rd_w=FOZIA&content-id=amzn1.sym.3ca766ce-c047-4185-879c-93939bfa9ae4&pf_rd_p=3ca766ce-c047-4185-879c-93939bfa9ae4&pf_rd_r=0DDGQBBTYHA7QFKTY5PJ&pd_rd_wg=6HM9R&pd_rd_r=7d67977a-c395-4a26-91a8-303b45d609dd&pd_rd_i=B07MG3VFB9&psc=1&ref_=pd_bap_d_grid_rp_0_1_ec_pd_nav_hcs_rp_4_t)
 > [!NOTE]
 > * Connector was attached to its terminals.
 > * First time I ordered the solenoid, its rod had the advertised diameter (8mm) and the PiGun handle was designed to fit it. Ordered again the same item but the rod was slightly larger and the slot had to be filed down.
