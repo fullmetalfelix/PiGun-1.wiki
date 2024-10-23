@@ -7,6 +7,10 @@ Here is a list of all components required to build a PiGun.
 * [Heschen HS-1039 solenoid (24V, 25N)](https://www.amazon.de/-/en/Hechen-Electric-Magnet-HS-1039-DC24V/dp/B07MG3VFB9?pd_rd_w=FOZIA&content-id=amzn1.sym.3ca766ce-c047-4185-879c-93939bfa9ae4&pf_rd_p=3ca766ce-c047-4185-879c-93939bfa9ae4&pf_rd_r=0DDGQBBTYHA7QFKTY5PJ&pd_rd_wg=6HM9R&pd_rd_r=7d67977a-c395-4a26-91a8-303b45d609dd&pd_rd_i=B07MG3VFB9&psc=1&ref_=pd_bap_d_grid_rp_0_1_ec_pd_nav_hcs_rp_4_t)
 * [LM2596 DC to DC Buck Converter](https://www.amazon.de/dp/B0823P6PW6?ref=ppx_yo2ov_dt_b_fed_asin_title)
 
+> [!NOTE]
+> * solenoid rod diameter should be 8mm - the second time I ordered the same items, they were slightly wider and the PiGun handle needed some sanding
+> * the PiGun slide is designed to fit exactly this solenoid (assuming the manufacturer is not changing them)
+
 
 ### Cables
 
@@ -21,6 +25,9 @@ Here is a list of all components required to build a PiGun.
 
 * solid-core wires
 * bundle wires
+
+> [!NOTE]  
+> One could use other connectors instead of the CDH, as long as they fit on the PCB and in the PiGun handle. Dupont should be avoided as they tend to disengage with vibrations.
 
 
 ### Buttons & Switches
@@ -58,6 +65,9 @@ Here is a list of all components required to build a PiGun.
 * solid-core wires
 * bundle wires
 
+> [!IMPORTANT]  
+> * actual resistor values might need to be adjusted
+> * the PiGun handle is designed to fit exactly the PCBs listed here
 
 
 ### Screws
