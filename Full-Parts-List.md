@@ -1,7 +1,47 @@
-Here is a list of all components required to build a PiGun:
+Here is a list of all components required to build a PiGun.
 
-* Raspberry Pi Zero W (or Pi Zero 2 W)
-* PiCamera V2.1 NoIR
-* ArduCam sensor extension cable 200mm
-* PiCamera stub ribbon connector for Pi Zero
+For the main assembly:
+
+* [Raspberry Pi Zero W (or Pi Zero 2 W)](https://www.raspberrypi.com/products/raspberry-pi-zero-w/)
+* [PiCamera V2.1 NoIR](https://www.raspberrypi.com/products/pi-noir-camera-v2/)
+* [ArduCam sensor extension cable 200mm](https://www.arducam.com/product/200mm-sensor-extension-cable-for-raspberry-pi-v2-v3-support-working-on-raspberry-pi-and-jetson-nano/)
+* [PiCamera stub ribbon connector for Pi Zero](https://thepihut.com/products/raspberry-pi-zero-stub-camera-cable-38mm)
 * [Heschen HS-1039 solenoid (24V, 25N)](https://www.amazon.de/-/en/Hechen-Electric-Magnet-HS-1039-DC24V/dp/B07MG3VFB9?pd_rd_w=FOZIA&content-id=amzn1.sym.3ca766ce-c047-4185-879c-93939bfa9ae4&pf_rd_p=3ca766ce-c047-4185-879c-93939bfa9ae4&pf_rd_r=0DDGQBBTYHA7QFKTY5PJ&pd_rd_wg=6HM9R&pd_rd_r=7d67977a-c395-4a26-91a8-303b45d609dd&pd_rd_i=B07MG3VFB9&psc=1&ref_=pd_bap_d_grid_rp_0_1_ec_pd_nav_hcs_rp_4_t)
+
+For the power supply board:
+
+* [LM2596 DC to DC Buck Converter](https://www.amazon.de/dp/B0823P6PW6?ref=ppx_yo2ov_dt_b_fed_asin_title)
+* [Elegoo perfboard 3cm x 7cm](https://www.amazon.de/dp/B0734XYJPM?psc=1&ref=ppx_yo2ov_dt_b_product_details)
+* [PCB screw connector (3 slots)](https://www.amazon.de/dp/B07Z7NTWXT?ref=ppx_yo2ov_dt_b_fed_asin_title)
+* male headers (4 single ones)
+* [DC female socket](https://www.amazon.de/dp/B089DXQDS9?ref=ppx_yo2ov_dt_b_fed_asin_title)
+* solid-core wires
+
+For the main board:
+
+* female header for RPi (2x20 2.54mm pitch)
+* n-type MOSFET (high current)
+* diode
+* NE555 timer (dip 8)
+* PC817 optocoupler (dip 4)
+* IC socket (one dip 14 or one dip 4 and one dip 8)
+* three colored LEDs, 3mm diameter (recommended red, yellow and green)
+* tactile switches 6x6x5mm x6
+* [CDR two-positions connectors x6, right-angle](https://www.digikey.fi/en/products/detail/adam-tech/CDR-02-GR/14114178?s=N4IgTCBcDa4AwFYDsBaAwgEQEormFA4jgHIYgC6AvkA)
+* capactors:
+  * 10 nF x1
+  * 100 uF x1
+* resistors:
+  * 330 ohm x3
+  * 220 ohm x3
+  * 75 ohm x1
+  * ...
+
+
+
+* bundle wires
+
+* M3 screws and nuts
+* M2 screws and nuts
+
+
