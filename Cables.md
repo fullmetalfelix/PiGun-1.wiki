@@ -40,3 +40,7 @@ The wires should be soldered on the inner side of the tactile switch pins, other
 
 ## Solenoid
 
+The solenoid terminals are usually naked wires, and need to be terminated with a connector matching the one found on the [main board](https://github.com/fullmetalfelix/PiGun-1/wiki/Electronics#main-board). If the wires are longer than needed they can be trimmed.
+
+* add picture here
+
