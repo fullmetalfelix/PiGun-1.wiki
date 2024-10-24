@@ -32,7 +32,8 @@ Here is a list of all components required to build a PiGun.
 
 ### Buttons & Switches
 
-* tactile switches 6x6x5mm x8
+* [tactile switches 6x6x5mm x8](https://www.amazon.de/-/en/Tactile-Switches-Accessories-6X6X5MM-Breadboard/dp/B0CR1X5FSQ/ref=sr_1_6?crid=373BFUW0LE37E&dib=eyJ2IjoiMSJ9.q_68wg5yzHkeFB7VD2N1t2aA5Cewm10M2Dq1B6nRt9aVkUthweudOYMaImvZNkmirjLBzFxP-Y7Lueq4n1X5HLnMgA-0Wuw6YIuCk-uef1lNDUMhA0x8KOXSePZ6V27G3XfRdxXoXg4WNzy_XGKfyrinFtseUJiRQ0o0sDAKsG-Sc1_SK_xpF0qZ0tVvU_G9fxu3B71pRiIkyxLk4NUDoMvrHwobo8dwPP-X4ViNvxnOgEI0kIb6xMXqj3kkFmRM1-JszPFkN_KpYXMVDE3pK8M_h8VjlYv2tPWosvTO6zE.4zc4tKHNUYwdkCjyIO1OsxpZUt2DYvYVcBvQeAzbZnY&dib_tag=se&keywords=tactile+switches+6x6x5&qid=1729752282&s=industrial&sprefix=tactile+switches+6x6x5%2Cindustrial%2C79&sr=1-6)
+
 * [springy lever switch button x1](https://www.amazon.de/-/en/InduSKY-Switch-Momentary-Roller-Action/dp/B08734MSDD/ref=pd_sbs_d_sccl_3_2/257-4973534-9248927?pd_rd_w=l51aS&content-id=amzn1.sym.f21ac083-61df-454e-aa6b-f34c98eb37f2&pf_rd_p=f21ac083-61df-454e-aa6b-f34c98eb37f2&pf_rd_r=GPVBKG0ZHNB639B0THPS&pd_rd_wg=GUs3X&pd_rd_r=01df725b-c890-4cef-9a97-e7218c62f271&pd_rd_i=B08734MSDD&psc=1)
 
 
