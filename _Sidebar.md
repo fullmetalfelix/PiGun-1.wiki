@@ -5,4 +5,5 @@
 * ## [Electronics](https://github.com/fullmetalfelix/PiGun-1/wiki/Electronics)
 * ## [Cables](https://github.com/fullmetalfelix/PiGun-1/wiki/Cables)
 * ## [LightGun Assembly](https://github.com/fullmetalfelix/PiGun-1/wiki/LightGun-Assembly)
+* ## [LEDBar Assembly](https://github.com/fullmetalfelix/PiGun-1/wiki/LEDBar-Assembly)
 # [Software Setup](https://github.com/fullmetalfelix/PiGun-1/wiki/Software-Setup)
