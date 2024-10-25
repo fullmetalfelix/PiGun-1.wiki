@@ -12,6 +12,7 @@ Here is a list of all components required to build a PiGun.
 > [!NOTE]
 > * solenoid rod diameter should be 8mm - the second time I ordered the same items, they were slightly wider and the PiGun handle needed some sanding
 > * the PiGun slide is designed to fit exactly this solenoid (assuming the manufacturer is not changing them)
+> * Pi Zero W 2 works but requires a 32bit OS with the old camera stack (libMMAL)
 
 
 ### Cables
