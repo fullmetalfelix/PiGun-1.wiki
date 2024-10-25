@@ -12,13 +12,13 @@ Here is a list of all components required to build a PiGun.
 > [!NOTE]
 > * solenoid rod diameter should be 8mm - the second time I ordered the same items, they were slightly wider and the PiGun handle needed some sanding
 > * the PiGun slide is designed to fit exactly this solenoid (assuming the manufacturer is not changing them)
-> * Pi Zero W 2 works but requires a 32bit OS with the old camera stack (libMMAL)
+> * PiZero W 2 works but requires a 32bit OS with the old camera stack (libMMAL)
 
 
 ### Cables
 
 * [ArduCam sensor extension cable 200mm](https://www.arducam.com/product/200mm-sensor-extension-cable-for-raspberry-pi-v2-v3-support-working-on-raspberry-pi-and-jetson-nano/)
-* [PiCamera stub ribbon connector for Pi Zero](https://thepihut.com/products/raspberry-pi-zero-stub-camera-cable-38mm)
+* [PiCamera stub ribbon connector for PiZero](https://thepihut.com/products/raspberry-pi-zero-stub-camera-cable-38mm)
 
 * [CDR two-positions connectors x6, right-angle](https://www.digikey.fi/en/products/detail/adam-tech/CDR-02-GR/14114178?s=N4IgTCBcDa4AwFYDsBaAwgEQEormFA4jgHIYgC6AvkA)
 
