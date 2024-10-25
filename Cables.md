@@ -1,7 +1,7 @@
 # Overview
 
 
-All cables are secured to the main board with XXX connectors. In practice you can use any other type of connector that fits on the board.
+All cables are secured to the main board with [CDH/CDR](https://www.digikey.fi/en/products/detail/adam-tech/CDH-02/14114137?s=N4IgTCBcDaIARgAwFYDsBaAwgEQBLsTHQDls4QBdAXyA) connectors. In practice you can use any other type of connector that fits on the board.
 
 > [!TIP]
 > Avoid Dupont connectors... they do not like to stay in place!
@@ -45,7 +45,7 @@ Here are approximate lengths for the wires:
 
 ## Solenoid
 
-The solenoid terminals are usually naked wires, and need to be terminated with a connector matching the one found on the [main board](https://github.com/fullmetalfelix/PiGun-1/wiki/Electronics#main-board). If the wires are longer than needed they can be trimmed.
+The solenoid terminals are usually naked wires, and need to be housed in a connector matching the one found on the [main board](https://github.com/fullmetalfelix/PiGun-1/wiki/Electronics#main-board). If the wires are longer than needed they can be trimmed.
 
 * add picture here
 
