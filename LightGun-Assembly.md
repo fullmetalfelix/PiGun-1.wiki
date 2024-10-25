@@ -37,7 +37,7 @@
 # Instructions
 
 > [!IMPORTANT]
-> Before assembling, make sure the Pi Zero W can be accessed via SSH on your WiFi network, and the software is installed.
+> Before assembling, make sure the Pi Zero W can be accessed via SSH on your WiFi network, and the software is installed. 
 
 
 
@@ -75,7 +75,7 @@ The camera holder assembly is now ready.
 
 
 > [!NOTE]
-> The 3D printed holes should have the right size to hold the screws in place without a nut on the other side. However, after putting screws in and out multiple times, the frame will get loose and require the nuts.
+> The 3D printed holes should have the right size to hold the screws in place without a nut on the other side (depending on the printer's precision). However, after putting screws in and out multiple times, the frame will get loose and require the nuts.
 
 
 
