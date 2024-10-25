@@ -27,15 +27,20 @@ All cables are secured to the main board with XXX connectors. In practice you ca
 
 ## Handle Button Cables
 
+These cables connect buttons in the handle (trigger, reload and magazine) to the main board. They consist of two wires, which will be ultimately connected to a GPIO and the ground respectively, they are terminated on one side by the button switch and on the other side by a connector matching the one found on the main PCB.
 
-### Trigger button (TRG)
+Reload and magazine button use a 6x6x5 tactile switch, and the trigger button uses the lever action switch.
+Here are approximate lengths for the wires:
 
+| cable  | wire length | button type |
+| -------- | --------- |--------- |
+| trigger  | 12cm  | lever action |
+| reload   | 12cm  | 6x6x5 switch |
+| magazine | 12cm  | 6x6x5 switch |
 
-### Reload button (RLD)
-
-The wires should be soldered on the inner side of the tactile switch pins, otherwise it will not fit in the slot located in the right-hand side of the 3D printed PiGun handle.
-
-### Magazine button (MAG)
+> [!TIP]
+> * RLD cable could use solid-core wires, so it will stay in place more easily.
+> * the wires of RLD cable should be soldered to the inner side of the headers of the tactile switch or it might not fit in its slot in the handle.
 
 
 ## Solenoid
