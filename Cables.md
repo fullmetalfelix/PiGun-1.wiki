@@ -26,7 +26,7 @@ Two power cables are required for the 24V and 5V line respectively: each cable n
 
 ## Handle Button Cables
 
-These cables connect buttons in the handle (trigger, reload and magazine) to the main board. They consist of two wires, which will be ultimately connected to a GPIO and the ground respectively, they are terminated on one side by the button switch and on the other side by a connector matching the one found on the main PCB.
+These cables connect buttons in the handle (trigger [TRG], reload [RLD] and magazine [MAG]) to the main board. They consist of two wires, which will be ultimately connected to a GPIO and the ground respectively, they are terminated on one side by the button switch and on the other side by a connector matching the one found on the main PCB.
 
 Reload and magazine button use a 6x6x5 tactile switch, and the trigger button uses the lever action switch.
 Here are approximate lengths for the wires:
