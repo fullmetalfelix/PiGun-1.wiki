@@ -9,19 +9,18 @@ All cables are secured to the main board with [CDH/CDR](https://www.digikey.fi/e
 
 ## Power Cables
 
-
-### 5V line
-
-
-> [!CAUTION]
-> Make sure the +5V/GND wires will connect where they are supposed to, or the Pi Zero and other electronic components will likely fry.
+Two power cables are required for the 24V and 5V line respectively: each cable needs two wires for the +V and the ground. The wires on one side are housed in a connector, and remain naked on the other side, because in our design they go in a [screw connector](https://www.amazon.de/dp/B07Z7NTWXT?ref=ppx_yo2ov_dt_b_fed_asin_title).
 
 
-### 24V line
+| cable  | wire length |
+| -------- | --------- |
+| +24V line | 12cm  |
+| +5V line  | 12cm  |
 
 
 > [!CAUTION]
-> Make sure the +24V/GND wires will connect where they are supposed to, or the Pi Zero and other electronic components will likely fry.
+> Make sure the +V/GND wires will connect where they are supposed to, or the Pi Zero and other electronic components will likely fry.
+
 
 
 
